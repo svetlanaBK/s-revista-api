@@ -1,0 +1,8 @@
+fastapi==0.115.5
+uvicorn[standard]==0.32.0
+pydantic==2.9.2
+sqlalchemy==2.0.36
+sqlite-utils==3.36
+python-multipart==0.0.12
+passlib[bcrypt]==1.7.4
+PyJWT==2.9.0
